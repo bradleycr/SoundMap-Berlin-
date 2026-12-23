@@ -35,4 +35,6 @@ graph TD;
 
 ---
 
-This project is for personal use and experimentation.
+## License
+
+MIT — see [LICENSE](LICENSE).
